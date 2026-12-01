@@ -38,8 +38,11 @@
 ## Stats
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=wjdtmddn123&show_icons=true&hide_border=true&count_private=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wjdtmddn123&layout=compact&hide_border=true"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=wjdtmddn123&theme=default"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=wjdtmddn123&theme=default"/>
+</p>
+<p>
+  <img src="https://streak-stats.demolab.com?user=wjdtmddn123&hide_border=true"/>
 </p>
 
 <img src="https://ghchart.rshah.org/2a5298/wjdtmddn123" width="100%"/>
